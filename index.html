@@ -7,6 +7,7 @@
     <title>MealShare Aldershot | Sharing Food, Sharing Hope</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body data-page="home">
 
 <header class="site-header">
@@ -82,7 +83,7 @@
 
     <div class="restaurant-grid">
 
-        <!-- BYANJAN -->
+        <!-- BYANJAN RESTAURANT -->
         <article class="restaurant-card byanjan-card">
             <div class="restaurant-banner byanjan-banner">
                 <span class="restaurant-symbol">🍃</span>
@@ -91,6 +92,7 @@
 
             <div class="restaurant-content">
                 <p class="restaurant-category">GREEN PARTNER</p>
+
                 <h3>BYANJAN RESTAURANT &amp; CAFE</h3>
 
                 <p>
@@ -111,7 +113,7 @@
             </div>
         </article>
 
-        <!-- NANGLO -->
+        <!-- NANGLO RESTAURANT -->
         <article class="restaurant-card nanglo-card">
             <div class="restaurant-banner nanglo-banner">
                 <span class="restaurant-symbol">🍊</span>
@@ -120,6 +122,7 @@
 
             <div class="restaurant-content">
                 <p class="restaurant-category">WARM COMMUNITY PARTNER</p>
+
                 <h3>NANGLO CAFE RESTAURANT</h3>
 
                 <p>
@@ -178,18 +181,25 @@
             </select>
 
             <label for="requestName">Your name</label>
-            <input id="requestName" type="text" placeholder="Enter your name" required>
+            <input id="requestName" type="text"
+                   placeholder="Enter your name" required>
 
             <label for="requestContact">Contact details</label>
-            <input id="requestContact" type="text" placeholder="Email or phone number" required>
+            <input id="requestContact" type="text"
+                   placeholder="Email or phone number" required>
 
             <label for="requestQuantity">Number of portions requested</label>
-            <input id="requestQuantity" type="number" min="1" max="100" placeholder="e.g. 2" required>
+            <input id="requestQuantity" type="number" min="1" max="100"
+                   placeholder="e.g. 2" required>
 
             <label for="requestMessage">Additional information</label>
-            <textarea id="requestMessage" rows="3" placeholder="Optional message"></textarea>
+            <textarea id="requestMessage" rows="3"
+                      placeholder="Optional message"></textarea>
 
-            <button type="submit" class="primary-button">Submit Food Request</button>
+            <button type="submit" class="primary-button">
+                Submit Food Request
+            </button>
+
             <p id="requestFeedback" class="feedback" aria-live="polite"></p>
         </form>
     </div>
@@ -202,5 +212,6 @@
 </footer>
 
 <script src="js/app.js"></script>
+
 </body>
 </html>
