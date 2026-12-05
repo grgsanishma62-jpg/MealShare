@@ -1,0 +1,887 @@
+
+/* =====================================
+   MEALSHARE ALDERSHOT - MAIN STYLES
+===================================== */
+
+:root {
+    --green: #26734d;
+    --green-dark: #174b32;
+    --green-light: #e8f2eb;
+
+    --orange: #bd6738;
+    --orange-dark: #914821;
+    --orange-light: #f8eee7;
+
+    --dark: #25332b;
+    --text: #59645d;
+    --background: #fafaf7;
+    --white: #ffffff;
+    --border: #e5e8e3;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* HEADER */
+
+.site-header {
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.site-header nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.site-header nav a {
+    color: var(--dark);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.site-header nav a:hover {
+    color: var(--green);
+}
+
+.nav-button {
+    border: none;
+    background: var(--dark);
+    color: white !important;
+    padding: 11px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 490px;
+    padding: 85px 9%;
+    background: linear-gradient(120deg, #eaf3eb, #f8f5e9);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.08;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    max-width: 520px;
+    color: var(--text);
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+.hero-decoration {
+    font-size: 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hero-decoration span:nth-child(2) {
+    margin-left: 55px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.primary-button {
+    background: var(--green);
+    color: white;
+}
+
+.primary-button:hover {
+    background: var(--green-dark);
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    background: #e8ece7;
+    color: var(--dark);
+    margin-left: 8px;
+}
+
+.secondary-button:hover {
+    background: #dce4dc;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 75px 8%;
+}
+
+.section-heading {
+    max-width: 720px;
+    text-align: center;
+    margin: 0 auto 40px;
+}
+
+.section-heading h2,
+.request-intro h2 {
+    font-size: clamp(28px, 4vw, 39px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:last-child {
+    color: var(--text);
+}
+
+/* FEATURE CARDS */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    padding: 30px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    text-align: center;
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* RESTAURANTS */
+
+.restaurant-section {
+    background: #f1f4ef;
+}
+
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.restaurant-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: 0 5px 18px rgba(30, 50, 35, 0.05);
+}
+
+.restaurant-banner {
+    min-height: 160px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+.byanjan-banner {
+    background: linear-gradient(120deg, #dceee1, #b6d7c0);
+    color: var(--green-dark);
+}
+
+.nanglo-banner {
+    background: linear-gradient(120deg, #f8e4d4, #eec19e);
+    color: var(--orange-dark);
+}
+
+.restaurant-symbol {
+    font-size: 55px;
+}
+
+.partner-label {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 8px 10px;
+    border-radius: 20px;
+}
+
+.restaurant-content {
+    padding: 28px;
+}
+
+.restaurant-category {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.byanjan-card .restaurant-category,
+.byanjan-card .restaurant-link {
+    color: var(--green);
+}
+
+.nanglo-card .restaurant-category,
+.nanglo-card .restaurant-link {
+    color: var(--orange);
+}
+
+.restaurant-content h3 {
+    font-size: 20px;
+    margin-bottom: 13px;
+}
+
+.restaurant-content > p:not(.restaurant-category) {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.restaurant-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 22px;
+}
+
+.restaurant-link {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.request-button {
+    display: inline-block;
+    padding: 11px 18px;
+    border-radius: 8px;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.byanjan-request {
+    background: var(--green);
+}
+
+.nanglo-request {
+    background: var(--orange);
+}
+
+.request-button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+/* DONATION GALLERY */
+
+.donation-section {
+    background: white;
+}
+
+.donation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.donation-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.donation-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    background: #eee;
+}
+
+.donation-card-content {
+    padding: 18px;
+}
+
+.donation-card h3 {
+    margin-bottom: 8px;
+}
+
+.donation-card p {
+    font-size: 13px;
+    color: var(--text);
+    margin-bottom: 7px;
+}
+
+.donation-partner {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.byanjan-text {
+    color: var(--green);
+}
+
+.nanglo-text {
+    color: var(--orange);
+}
+
+.donation-status {
+    display: inline-block;
+    margin-top: 9px;
+    padding: 5px 9px;
+    background: #eaf3eb;
+    color: var(--green-dark);
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.empty-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: var(--text);
+    padding: 35px;
+    background: white;
+    border-radius: 10px;
+}
+
+/* REQUEST SECTION */
+
+.request-section {
+    background: #eef2ed;
+}
+
+.request-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    max-width: 1100px;
+    margin: auto;
+    align-items: start;
+}
+
+.request-intro {
+    padding-top: 30px;
+}
+
+.request-intro > p:last-child {
+    color: var(--text);
+}
+
+/* FORMS */
+
+.main-form {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.main-form label,
+.login-card label {
+    font-weight: 700;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.main-form input,
+.main-form textarea,
+.main-form select,
+.login-card input,
+.login-card select {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #dce2dc;
+    border-radius: 7px;
+    background: white;
+    outline: none;
+    color: var(--dark);
+}
+
+.main-form input:focus,
+.main-form textarea:focus,
+.main-form select:focus,
+.login-card input:focus,
+.login-card select:focus {
+    border-color: var(--green);
+}
+
+.main-form textarea {
+    resize: vertical;
+}
+
+.main-form button {
+    margin-top: 10px;
+}
+
+.feedback {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--green);
+    margin-top: 5px;
+}
+
+.feedback.error {
+    color: #b83232;
+}
+
+.small-note {
+    color: #788078;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* LOGIN */
+
+.login-wrapper {
+    min-height: 80vh;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 35px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.login-card h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.login-card > p:not(.eyebrow) {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-card button {
+    margin-top: 10px;
+}
+
+/* DASHBOARD */
+
+.dashboard-wrapper {
+    max-width: 1200px;
+    margin: auto;
+    padding: 55px 25px 80px;
+}
+
+.dashboard-heading {
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 13px;
+}
+
+.byanjan-theme .dashboard-heading {
+    background: var(--green-light);
+}
+
+.nanglo-theme .dashboard-heading {
+    background: var(--orange-light);
+}
+
+.byanjan-theme .dashboard-heading .eyebrow {
+    color: var(--green);
+}
+
+.nanglo-theme .dashboard-heading .eyebrow {
+    color: var(--orange);
+}
+
+.dashboard-heading h1 {
+    font-size: clamp(25px, 4vw, 36px);
+    margin-bottom: 8px;
+}
+
+.dashboard-heading p:last-child {
+    color: var(--text);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.stat-card span {
+    display: block;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 29px;
+    margin-top: 8px;
+}
+
+.byanjan-theme .stat-card strong {
+    color: var(--green);
+}
+
+.nanglo-theme .stat-card strong {
+    color: var(--orange);
+}
+
+.dashboard-panel {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 25px;
+}
+
+.dashboard-panel h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.dashboard-panel > p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.panel-heading h2 {
+    margin-bottom: 0;
+}
+
+.byanjan-theme .main-form .primary-button {
+    background: var(--green);
+}
+
+.nanglo-theme .main-form .primary-button {
+    background: var(--orange);
+}
+
+/* DASHBOARD RECORDS */
+
+.management-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.management-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 18px;
+}
+
+.management-card img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #eee;
+}
+
+.management-card h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.management-card p {
+    color: var(--text);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.management-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.management-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.action-button {
+    background: #e7eee8;
+    color: var(--green-dark);
+}
+
+.delete-button,
+.reject-button {
+    background: #f8e7e5;
+    color: #a52b27;
+}
+
+.accept-button,
+.complete-button {
+    background: #e5f2e8;
+    color: #24653b;
+}
+
+.management-card input[type="number"] {
+    width: 90px;
+    padding: 7px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+.status-label {
+    display: inline-block;
+    padding: 4px 9px;
+    background: #f0f0ed;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.status-pending {
+    color: #91601d;
+    background: #fff3d9;
+}
+
+.status-accepted {
+    color: #27633d;
+    background: #e4f1e6;
+}
+
+.status-rejected {
+    color: #a52b27;
+    background: #f8e7e5;
+}
+
+.status-completed {
+    color: #27633d;
+    background: #e4f1e6;
+}
+
+/* FOOTER */
+
+.site-footer {
+    padding: 35px 20px;
+    text-align: center;
+    background: #24352b;
+    color: white;
+}
+
+.site-footer .logo {
+    color: white;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.site-footer .logo span {
+    color: #a8d4b2;
+}
+
+.site-footer p {
+    font-size: 13px;
+    margin: 4px;
+}
+
+.footer-note {
+    color: #bdc8bf;
+    font-size: 11px !important;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+    .site-header {
+        flex-direction: column;
+    }
+
+    .site-header nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .restaurant-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .request-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .donation-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-decoration {
+        flex-direction: row;
+        font-size: 40px;
+    }
+
+    .hero-decoration span:nth-child(2) {
+        margin-left: 0;
+    }
+
+    .section {
+        padding: 50px 6%;
+    }
+
+    .donation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .management-card {
+        grid-template-columns: 1fr;
+    }
+
+    .management-card img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .login-card {
+        padding: 25px;
+    }
+
+    .secondary-button {
+        margin-left: 0;
+    }
+}
