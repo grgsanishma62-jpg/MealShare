@@ -7,7 +7,8 @@
     <title>Restaurant Login | MealShare</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-page="login">
+
+<body data-page="login" class="login-default">
 
 <header class="site-header">
     <a href="index.html" class="logo">Meal<span>Share</span></a>
@@ -18,34 +19,60 @@
 
 <main class="login-wrapper">
     <div class="login-card">
-        <p class="eyebrow">PARTNER ACCESS</p>
-        <h1>Restaurant Login</h1>
+
+        <p class="eyebrow" id="loginEyebrow">PARTNER ACCESS</p>
+
+        <h1 id="loginTitle">Restaurant Login</h1>
+
         <p>Sign in to manage your restaurant's donations and requests.</p>
 
         <form id="loginForm">
+
             <label for="restaurantChoice">Select your restaurant</label>
 
             <select id="restaurantChoice" required>
                 <option value="">Choose restaurant</option>
                 <option value="byanjan">BYANJAN RESTAURANT &amp; CAFE</option>
-                <option value="nanglo">NANGLO CAFE RESTAURANT</option>
+                <option value="nanglo">NANGLO CAFE &amp; RESTAURANT</option>
             </select>
 
             <label for="restaurantPassword">Password</label>
-            <input id="restaurantPassword" type="password"
-                   placeholder="Enter password" required>
 
-            <button type="submit" class="primary-button">Login</button>
+            <div class="password-wrapper">
+                <input
+                    id="restaurantPassword"
+                    type="password"
+                    placeholder="Enter password"
+                    required
+                >
+
+                <button
+                    type="button"
+                    id="togglePassword"
+                    class="password-toggle"
+                    aria-label="Show password"
+                    aria-pressed="false"
+                >
+                    Show
+                </button>
+            </div>
+
+            <button type="submit" class="primary-button login-submit">
+                Login
+            </button>
 
             <p id="loginFeedback" class="feedback" aria-live="polite"></p>
+
         </form>
 
         <p class="small-note">
             Demonstration login only. Do not use real passwords.
         </p>
+
     </div>
 </main>
 
 <script src="js/login.js"></script>
+
 </body>
 </html>
