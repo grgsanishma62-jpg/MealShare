@@ -885,3 +885,239 @@ a {
         margin-left: 0;
     }
 }
+
+/* =========================================
+   MEALSHARE RESTAURANT BRANDING UPDATE
+========================================= */
+
+:root {
+    /* BYANJAN - bright green */
+    --green: #65B832;
+    --green-dark: #43851F;
+    --green-light: #E8F2DF;
+
+    /* NANGLO - red, deep brown and cream */
+    --orange: #A5222A;
+    --orange-dark: #593326;
+    --orange-light: #F7EEE5;
+}
+
+/* BYANJAN RESTAURANT CARD */
+
+.byanjan-banner {
+    background: linear-gradient(120deg, #E8F2DF, #B7DE9C);
+    color: #43851F;
+}
+
+.byanjan-card .restaurant-category {
+    color: #43851F;
+}
+
+.byanjan-request {
+    background: #65B832;
+}
+
+.byanjan-request:hover {
+    background: #43851F;
+}
+
+/* NANGLO RESTAURANT CARD */
+
+.nanglo-banner {
+    background: linear-gradient(120deg, #F7EEE5, #D9B69B);
+    color: #593326;
+}
+
+.nanglo-card {
+    border-top: 4px solid #A5222A;
+}
+
+.nanglo-card .restaurant-category {
+    color: #A5222A;
+}
+
+.nanglo-card .restaurant-content h3 {
+    color: #593326;
+}
+
+.nanglo-request {
+    background: #A5222A;
+}
+
+.nanglo-request:hover {
+    background: #593326;
+}
+
+/* RESTAURANT LOGIN PASSWORD FIELD */
+
+.password-wrapper {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+    border: 1px solid #dce2dc;
+    border-radius: 7px;
+    overflow: hidden;
+    background: white;
+}
+
+.password-wrapper input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 12px 13px;
+}
+
+.password-wrapper input:focus {
+    border: none;
+}
+
+.password-toggle {
+    border: none;
+    background: white;
+    color: #59645d;
+    padding: 0 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.password-toggle:hover {
+    opacity: 0.7;
+}
+
+/* DEFAULT LOGIN */
+
+.login-default .login-card {
+    border-top: 5px solid #65B832;
+}
+
+/* BYANJAN LOGIN */
+
+.login-byanjan {
+    background: #E8F2DF;
+}
+
+.login-byanjan .login-card {
+    border-top: 5px solid #65B832;
+}
+
+.login-byanjan .login-card .eyebrow {
+    color: #43851F;
+}
+
+.login-byanjan .login-card h1 {
+    color: #43851F;
+}
+
+.login-byanjan .login-card input:focus,
+.login-byanjan .login-card select:focus,
+.login-byanjan .password-wrapper:focus-within {
+    border-color: #65B832;
+}
+
+.login-byanjan .login-submit {
+    background: #65B832;
+}
+
+.login-byanjan .login-submit:hover {
+    background: #43851F;
+}
+
+.login-byanjan .password-toggle {
+    color: #43851F;
+}
+
+/* NANGLO LOGIN */
+
+.login-nanglo {
+    background: #F7EEE5;
+}
+
+.login-nanglo .login-card {
+    border-top: 5px solid #A5222A;
+}
+
+.login-nanglo .login-card .eyebrow {
+    color: #A5222A;
+}
+
+.login-nanglo .login-card h1 {
+    color: #593326;
+}
+
+.login-nanglo .login-card input:focus,
+.login-nanglo .login-card select:focus,
+.login-nanglo .password-wrapper:focus-within {
+    border-color: #A5222A;
+}
+
+.login-nanglo .login-submit {
+    background: #A5222A;
+}
+
+.login-nanglo .login-submit:hover {
+    background: #593326;
+}
+
+.login-nanglo .password-toggle {
+    color: #593326;
+}
+
+/* BYANJAN DASHBOARD */
+
+.byanjan-theme .dashboard-heading {
+    background: #E8F2DF;
+}
+
+.byanjan-theme .dashboard-heading .eyebrow,
+.byanjan-theme .stat-card strong {
+    color: #43851F;
+}
+
+.byanjan-theme .main-form .primary-button {
+    background: #65B832;
+}
+
+/* NANGLO DASHBOARD */
+
+.nanglo-theme .dashboard-heading {
+    background: #F7EEE5;
+    border-left: 5px solid #A5222A;
+}
+
+.nanglo-theme .dashboard-heading h1 {
+    color: #593326;
+}
+
+.nanglo-theme .dashboard-heading .eyebrow,
+.nanglo-theme .stat-card strong {
+    color: #A5222A;
+}
+
+.nanglo-theme .main-form .primary-button {
+    background: #A5222A;
+}
+
+.nanglo-theme .main-form .primary-button:hover {
+    background: #593326;
+}
+
+/* NANGLO BUTTONS AND ACCENTS */
+
+.nanglo-theme .action-button {
+    background: #F7EEE5;
+    color: #593326;
+}
+
+/* MOBILE PASSWORD FIELD */
+
+@media (max-width: 550px) {
+    .password-wrapper {
+        width: 100%;
+    }
+
+    .password-toggle {
+        padding: 0 12px;
+    }
+}
