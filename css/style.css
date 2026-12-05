@@ -4,14 +4,17 @@
 ===================================== */
 
 :root {
-    --green: #26734d;
-    --green-dark: #174b32;
-    --green-light: #e8f2eb;
+    /* BYANJAN COLOURS */
+    --green: #65B832;
+    --green-dark: #478C24;
+    --green-light: #E8F2DF;
 
-    --orange: #bd6738;
-    --orange-dark: #914821;
-    --orange-light: #f8eee7;
+    /* NANGLO COLOURS */
+    --orange: #A5222A;
+    --orange-dark: #593326;
+    --orange-light: #F7EEE5;
 
+    /* GENERAL COLOURS */
     --dark: #25332b;
     --text: #59645d;
     --background: #fafaf7;
@@ -110,7 +113,7 @@ a {
 .hero {
     min-height: 490px;
     padding: 85px 9%;
-    background: linear-gradient(120deg, #eaf3eb, #f8f5e9);
+    background: linear-gradient(120deg, #E8F2DF, #f8f5e9);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -122,7 +125,7 @@ a {
 }
 
 .eyebrow {
-    color: var(--green);
+    color: var(--green-dark);
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -265,14 +268,41 @@ a {
     padding: 30px;
 }
 
+/* BYANJAN - BRIGHT GREEN */
+
 .byanjan-banner {
-    background: linear-gradient(120deg, #dceee1, #b6d7c0);
-    color: var(--green-dark);
+    background: linear-gradient(120deg, #E8F2DF, #B7E39B);
+    color: #478C24;
+    border-bottom: 4px solid #65B832;
 }
 
+.byanjan-card {
+    border-top: 3px solid #65B832;
+}
+
+.byanjan-card .restaurant-category,
+.byanjan-card .restaurant-link {
+    color: #65B832;
+}
+
+/* NANGLO - RED, BROWN AND CREAM */
+
 .nanglo-banner {
-    background: linear-gradient(120deg, #f8e4d4, #eec19e);
-    color: var(--orange-dark);
+    background: linear-gradient(120deg, #F7EEE5, #E8D0BC);
+    color: #593326;
+    border-bottom: 4px solid #A5222A;
+}
+
+.nanglo-card {
+    border-top: 3px solid #A5222A;
+}
+
+.nanglo-card .restaurant-category {
+    color: #A5222A;
+}
+
+.nanglo-card .restaurant-link {
+    color: #593326;
 }
 
 .restaurant-symbol {
@@ -297,16 +327,6 @@ a {
     letter-spacing: 1.5px;
     font-weight: 800;
     margin-bottom: 9px;
-}
-
-.byanjan-card .restaurant-category,
-.byanjan-card .restaurant-link {
-    color: var(--green);
-}
-
-.nanglo-card .restaurant-category,
-.nanglo-card .restaurant-link {
-    color: var(--orange);
 }
 
 .restaurant-content h3 {
@@ -342,16 +362,28 @@ a {
     transition: 0.2s;
 }
 
+/* RESTAURANT REQUEST BUTTONS */
+
 .byanjan-request {
-    background: var(--green);
+    background: #65B832;
+    color: white;
+}
+
+.byanjan-request:hover {
+    background: #478C24;
 }
 
 .nanglo-request {
-    background: var(--orange);
+    background: #A5222A;
+    color: white;
+}
+
+.nanglo-request:hover {
+    background: #593326;
 }
 
 .request-button:hover {
-    opacity: 0.85;
+    opacity: 0.9;
     transform: translateY(-2px);
 }
 
@@ -403,19 +435,19 @@ a {
 }
 
 .byanjan-text {
-    color: var(--green);
+    color: #65B832;
 }
 
 .nanglo-text {
-    color: var(--orange);
+    color: #A5222A;
 }
 
 .donation-status {
     display: inline-block;
     margin-top: 9px;
     padding: 5px 9px;
-    background: #eaf3eb;
-    color: var(--green-dark);
+    background: #E8F2DF;
+    color: #478C24;
     border-radius: 20px;
     font-size: 11px;
     font-weight: 700;
@@ -501,7 +533,7 @@ a {
 .feedback {
     font-size: 13px;
     font-weight: 600;
-    color: var(--green);
+    color: #478C24;
     margin-top: 5px;
 }
 
@@ -556,6 +588,46 @@ a {
     margin-top: 10px;
 }
 
+/* BYANJAN LOGIN THEME */
+
+.login-byanjan {
+    background: linear-gradient(135deg, #E8F2DF, #B7E39B);
+}
+
+.login-byanjan .login-card {
+    border-top: 5px solid #65B832;
+}
+
+.login-byanjan .eyebrow {
+    color: #478C24;
+}
+
+.login-byanjan .primary-button {
+    background: #65B832;
+}
+
+/* NANGLO LOGIN THEME */
+
+.login-nanglo {
+    background: linear-gradient(135deg, #F7EEE5, #E8D0BC);
+}
+
+.login-nanglo .login-card {
+    border-top: 5px solid #A5222A;
+}
+
+.login-nanglo .eyebrow {
+    color: #A5222A;
+}
+
+.login-nanglo .primary-button {
+    background: #A5222A;
+}
+
+.login-nanglo .primary-button:hover {
+    background: #593326;
+}
+
 /* DASHBOARD */
 
 .dashboard-wrapper {
@@ -571,19 +643,21 @@ a {
 }
 
 .byanjan-theme .dashboard-heading {
-    background: var(--green-light);
+    background: #E8F2DF;
+    border-left: 5px solid #65B832;
 }
 
 .nanglo-theme .dashboard-heading {
-    background: var(--orange-light);
+    background: #F7EEE5;
+    border-left: 5px solid #A5222A;
 }
 
 .byanjan-theme .dashboard-heading .eyebrow {
-    color: var(--green);
+    color: #478C24;
 }
 
 .nanglo-theme .dashboard-heading .eyebrow {
-    color: var(--orange);
+    color: #A5222A;
 }
 
 .dashboard-heading h1 {
@@ -622,11 +696,11 @@ a {
 }
 
 .byanjan-theme .stat-card strong {
-    color: var(--green);
+    color: #65B832;
 }
 
 .nanglo-theme .stat-card strong {
-    color: var(--orange);
+    color: #A5222A;
 }
 
 .dashboard-panel {
@@ -661,11 +735,31 @@ a {
 }
 
 .byanjan-theme .main-form .primary-button {
-    background: var(--green);
+    background: #65B832;
+}
+
+.byanjan-theme .main-form .primary-button:hover {
+    background: #478C24;
 }
 
 .nanglo-theme .main-form .primary-button {
-    background: var(--orange);
+    background: #A5222A;
+}
+
+.nanglo-theme .main-form .primary-button:hover {
+    background: #593326;
+}
+
+.byanjan-theme .main-form input:focus,
+.byanjan-theme .main-form textarea:focus,
+.byanjan-theme .main-form select:focus {
+    border-color: #65B832;
+}
+
+.nanglo-theme .main-form input:focus,
+.nanglo-theme .main-form textarea:focus,
+.nanglo-theme .main-form select:focus {
+    border-color: #A5222A;
 }
 
 /* DASHBOARD RECORDS */
@@ -722,7 +816,7 @@ a {
 
 .action-button {
     background: #e7eee8;
-    color: var(--green-dark);
+    color: #478C24;
 }
 
 .delete-button,
@@ -733,8 +827,8 @@ a {
 
 .accept-button,
 .complete-button {
-    background: #e5f2e8;
-    color: #24653b;
+    background: #E8F2DF;
+    color: #478C24;
 }
 
 .management-card input[type="number"] {
@@ -760,8 +854,8 @@ a {
 }
 
 .status-accepted {
-    color: #27633d;
-    background: #e4f1e6;
+    color: #478C24;
+    background: #E8F2DF;
 }
 
 .status-rejected {
@@ -770,8 +864,8 @@ a {
 }
 
 .status-completed {
-    color: #27633d;
-    background: #e4f1e6;
+    color: #478C24;
+    background: #E8F2DF;
 }
 
 /* FOOTER */
@@ -883,241 +977,5 @@ a {
 
     .secondary-button {
         margin-left: 0;
-    }
-}
-
-/* =========================================
-   MEALSHARE RESTAURANT BRANDING UPDATE
-========================================= */
-
-:root {
-    /* BYANJAN - bright green */
-    --green: #65B832;
-    --green-dark: #43851F;
-    --green-light: #E8F2DF;
-
-    /* NANGLO - red, deep brown and cream */
-    --orange: #A5222A;
-    --orange-dark: #593326;
-    --orange-light: #F7EEE5;
-}
-
-/* BYANJAN RESTAURANT CARD */
-
-.byanjan-banner {
-    background: linear-gradient(120deg, #E8F2DF, #B7DE9C);
-    color: #43851F;
-}
-
-.byanjan-card .restaurant-category {
-    color: #43851F;
-}
-
-.byanjan-request {
-    background: #65B832;
-}
-
-.byanjan-request:hover {
-    background: #43851F;
-}
-
-/* NANGLO RESTAURANT CARD */
-
-.nanglo-banner {
-    background: linear-gradient(120deg, #F7EEE5, #D9B69B);
-    color: #593326;
-}
-
-.nanglo-card {
-    border-top: 4px solid #A5222A;
-}
-
-.nanglo-card .restaurant-category {
-    color: #A5222A;
-}
-
-.nanglo-card .restaurant-content h3 {
-    color: #593326;
-}
-
-.nanglo-request {
-    background: #A5222A;
-}
-
-.nanglo-request:hover {
-    background: #593326;
-}
-
-/* RESTAURANT LOGIN PASSWORD FIELD */
-
-.password-wrapper {
-    display: flex;
-    width: 100%;
-    align-items: stretch;
-    border: 1px solid #dce2dc;
-    border-radius: 7px;
-    overflow: hidden;
-    background: white;
-}
-
-.password-wrapper input {
-    flex: 1;
-    min-width: 0;
-    width: 100%;
-    border: none;
-    outline: none;
-    padding: 12px 13px;
-}
-
-.password-wrapper input:focus {
-    border: none;
-}
-
-.password-toggle {
-    border: none;
-    background: white;
-    color: #59645d;
-    padding: 0 15px;
-    font-weight: 700;
-    cursor: pointer;
-}
-
-.password-toggle:hover {
-    opacity: 0.7;
-}
-
-/* DEFAULT LOGIN */
-
-.login-default .login-card {
-    border-top: 5px solid #65B832;
-}
-
-/* BYANJAN LOGIN */
-
-.login-byanjan {
-    background: #E8F2DF;
-}
-
-.login-byanjan .login-card {
-    border-top: 5px solid #65B832;
-}
-
-.login-byanjan .login-card .eyebrow {
-    color: #43851F;
-}
-
-.login-byanjan .login-card h1 {
-    color: #43851F;
-}
-
-.login-byanjan .login-card input:focus,
-.login-byanjan .login-card select:focus,
-.login-byanjan .password-wrapper:focus-within {
-    border-color: #65B832;
-}
-
-.login-byanjan .login-submit {
-    background: #65B832;
-}
-
-.login-byanjan .login-submit:hover {
-    background: #43851F;
-}
-
-.login-byanjan .password-toggle {
-    color: #43851F;
-}
-
-/* NANGLO LOGIN */
-
-.login-nanglo {
-    background: #F7EEE5;
-}
-
-.login-nanglo .login-card {
-    border-top: 5px solid #A5222A;
-}
-
-.login-nanglo .login-card .eyebrow {
-    color: #A5222A;
-}
-
-.login-nanglo .login-card h1 {
-    color: #593326;
-}
-
-.login-nanglo .login-card input:focus,
-.login-nanglo .login-card select:focus,
-.login-nanglo .password-wrapper:focus-within {
-    border-color: #A5222A;
-}
-
-.login-nanglo .login-submit {
-    background: #A5222A;
-}
-
-.login-nanglo .login-submit:hover {
-    background: #593326;
-}
-
-.login-nanglo .password-toggle {
-    color: #593326;
-}
-
-/* BYANJAN DASHBOARD */
-
-.byanjan-theme .dashboard-heading {
-    background: #E8F2DF;
-}
-
-.byanjan-theme .dashboard-heading .eyebrow,
-.byanjan-theme .stat-card strong {
-    color: #43851F;
-}
-
-.byanjan-theme .main-form .primary-button {
-    background: #65B832;
-}
-
-/* NANGLO DASHBOARD */
-
-.nanglo-theme .dashboard-heading {
-    background: #F7EEE5;
-    border-left: 5px solid #A5222A;
-}
-
-.nanglo-theme .dashboard-heading h1 {
-    color: #593326;
-}
-
-.nanglo-theme .dashboard-heading .eyebrow,
-.nanglo-theme .stat-card strong {
-    color: #A5222A;
-}
-
-.nanglo-theme .main-form .primary-button {
-    background: #A5222A;
-}
-
-.nanglo-theme .main-form .primary-button:hover {
-    background: #593326;
-}
-
-/* NANGLO BUTTONS AND ACCENTS */
-
-.nanglo-theme .action-button {
-    background: #F7EEE5;
-    color: #593326;
-}
-
-/* MOBILE PASSWORD FIELD */
-
-@media (max-width: 550px) {
-    .password-wrapper {
-        width: 100%;
-    }
-
-    .password-toggle {
-        padding: 0 12px;
     }
 }
