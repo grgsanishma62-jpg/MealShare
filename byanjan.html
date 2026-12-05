@@ -12,14 +12,15 @@
 <header class="site-header">
     <a href="index.html" class="logo">Meal<span>Share</span></a>
     <nav>
-        <a href="index.html">View Public Website</a>
+        <a href="index.html">Public Website</a>
         <button id="logoutButton" class="nav-button" type="button">Logout</button>
     </nav>
 </header>
 
-<main class="dashboard-wrapper">
+<main class="dashboard-wrapper byanjan-theme">
+
     <section class="dashboard-heading">
-        <p class="eyebrow">RESTAURANT DASHBOARD</p>
+        <p class="eyebrow">GREEN PARTNER DASHBOARD</p>
         <h1>BYANJAN RESTAURANT &amp; CAFE</h1>
         <p>Manage your food donations, requests and collection records.</p>
     </section>
@@ -45,6 +46,56 @@
 
     <section class="dashboard-panel">
         <h2>Add a food donation</h2>
+
         <form id="donationForm" class="main-form">
+
             <label for="foodDescription">Food description</label>
-            <input id="foodDescription" type
+            <input id="foodDescription" type="text"
+                   placeholder="e.g. Vegetable curry and rice" required>
+
+            <label for="foodPortions">Number of portions available</label>
+            <input id="foodPortions" type="number" min="1" max="100"
+                   placeholder="e.g. 5" required>
+
+            <label for="foodDate">Available date</label>
+            <input id="foodDate" type="date" required>
+
+            <label for="foodNotes">Collection notes and allergy information</label>
+            <textarea id="foodNotes" rows="3"
+                      placeholder="Add ingredients, allergens and collection details"></textarea>
+
+            <label for="foodPhoto">Food photo</label>
+            <input id="foodPhoto" type="file" accept="image/*">
+
+            <p class="small-note">Demo photo limit: 700 KB.</p>
+
+            <button type="submit" class="primary-button">Publish Donation</button>
+            <p id="donationFeedback" class="feedback" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <section class="dashboard-panel">
+        <div class="panel-heading">
+            <h2>Your food donations</h2>
+            <button id="exportButton" class="secondary-button" type="button">
+                Export CSV
+            </button>
+        </div>
+        <div id="restaurantDonations" class="management-list"></div>
+    </section>
+
+    <section class="dashboard-panel">
+        <h2>Food requests</h2>
+        <p>Requests submitted for BYANJAN will appear here.</p>
+        <div id="restaurantRequests" class="management-list"></div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>MealShare Aldershot | BYANJAN Restaurant Dashboard</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
