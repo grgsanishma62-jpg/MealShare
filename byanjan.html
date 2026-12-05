@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BYANJAN Dashboard | MealShare</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard" data-restaurant="byanjan">
+
+<header class="site-header">
+    <a href="index.html" class="logo">Meal<span>Share</span></a>
+    <nav>
+        <a href="index.html">View Public Website</a>
+        <button id="logoutButton" class="nav-button" type="button">Logout</button>
+    </nav>
+</header>
+
+<main class="dashboard-wrapper">
+    <section class="dashboard-heading">
+        <p class="eyebrow">RESTAURANT DASHBOARD</p>
+        <h1>BYANJAN RESTAURANT &amp; CAFE</h1>
+        <p>Manage your food donations, requests and collection records.</p>
+    </section>
+
+    <section class="stats-grid">
+        <article class="stat-card">
+            <span>Total donations</span>
+            <strong id="statDonations">0</strong>
+        </article>
+        <article class="stat-card">
+            <span>Portions listed</span>
+            <strong id="statPortions">0</strong>
+        </article>
+        <article class="stat-card">
+            <span>Food requests</span>
+            <strong id="statRequests">0</strong>
+        </article>
+        <article class="stat-card">
+            <span>Portions distributed</span>
+            <strong id="statDistributed">0</strong>
+        </article>
+    </section>
+
+    <section class="dashboard-panel">
+        <h2>Add a food donation</h2>
+        <form id="donationForm" class="main-form">
+            <label for="foodDescription">Food description</label>
+            <input id="foodDescription" type
