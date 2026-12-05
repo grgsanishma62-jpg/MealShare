@@ -11,17 +11,20 @@
 
 <header class="site-header">
     <a href="index.html" class="logo">Meal<span>Share</span></a>
-    <nav><a href="index.html">← Back to Home</a></nav>
+    <nav>
+        <a href="index.html">← Back to Home</a>
+    </nav>
 </header>
 
 <main class="login-wrapper">
     <div class="login-card">
         <p class="eyebrow">PARTNER ACCESS</p>
         <h1>Restaurant Login</h1>
-        <p>Sign in to manage your restaurant's food donations and requests.</p>
+        <p>Sign in to manage your restaurant's donations and requests.</p>
 
         <form id="loginForm">
             <label for="restaurantChoice">Select your restaurant</label>
+
             <select id="restaurantChoice" required>
                 <option value="">Choose restaurant</option>
                 <option value="byanjan">BYANJAN RESTAURANT &amp; CAFE</option>
@@ -29,13 +32,17 @@
             </select>
 
             <label for="restaurantPassword">Password</label>
-            <input id="restaurantPassword" type="password" placeholder="Enter password" required>
+            <input id="restaurantPassword" type="password"
+                   placeholder="Enter password" required>
 
             <button type="submit" class="primary-button">Login</button>
+
             <p id="loginFeedback" class="feedback" aria-live="polite"></p>
         </form>
 
-        <p class="small-note">Demo website: use the restaurant demo passwords provided with the project instructions.</p>
+        <p class="small-note">
+            Demonstration login only. Do not use real passwords.
+        </p>
     </div>
 </main>
 
