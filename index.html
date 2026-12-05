@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,203 +6,260 @@
     <title>MealShare Aldershot | Sharing Food, Sharing Hope</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body data-page="home">
 
 <header class="site-header">
     <a href="index.html" class="logo">Meal<span>Share</span></a>
+
     <nav>
-        <a href="#about">Our Mission</a>
+        <a href="#mission">Our Mission</a>
         <a href="#restaurants">Our Restaurants</a>
-        <a href="#donations">Available Food</a>
-        <a href="#request">Request Food</a>
-        <a href="login.html" class="nav-button">Restaurant Login</a>
+        <a href="#available-food">Available Food</a>
+        <a href="#request-food">Request Food</a>
+        <a href="login.html">Restaurant Login</a>
     </nav>
 </header>
 
-<section class="hero">
-    <div class="hero-content">
-        <p class="eyebrow">MEALSHARE ALDERSHOT</p>
-        <h1>Sharing Food.<br>Sharing Hope.</h1>
-        <p>
-            Helping reduce food waste by connecting suitable surplus
-            food from local restaurants with people who need it.
-        </p>
-        <a href="#donations" class="primary-button">Explore Available Food</a>
-        <a href="#request" class="secondary-button">Request Food</a>
-    </div>
+<main>
 
-    <div class="hero-decoration">
-        <span>🥗</span>
-        <span>🍲</span>
-        <span>❤️</span>
-    </div>
-</section>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">MEALSHARE ALDERSHOT</p>
 
-<section class="section" id="about">
-    <div class="section-heading">
-        <p class="eyebrow">OUR MISSION</p>
-        <h2>Good food deserves to be shared.</h2>
-        <p>
-            MealShare Aldershot is a student project designed to help
-            local restaurants share suitable surplus food instead of
-            throwing it away. Our aim is to reduce food waste and
-            make food sharing easier within the community.
-        </p>
-    </div>
+            <h1>Sharing Food, Sharing Hope.</h1>
 
-    <div class="feature-grid">
-        <article class="feature-card">
-            <div class="feature-icon">🍽️</div>
-            <h3>Reduce Food Waste</h3>
-            <p>Give suitable surplus food another purpose instead of letting it go to waste.</p>
-        </article>
-
-        <article class="feature-card">
-            <div class="feature-icon">🤝</div>
-            <h3>Support the Community</h3>
-            <p>Connect available food with people who would like to request it.</p>
-        </article>
-
-        <article class="feature-card">
-            <div class="feature-icon">🌱</div>
-            <h3>Make a Difference</h3>
-            <p>Encourage responsible food use and community participation.</p>
-        </article>
-    </div>
-</section>
-
-<section class="section restaurant-section" id="restaurants">
-    <div class="section-heading">
-        <p class="eyebrow">OUR RESTAURANT PARTNERS</p>
-        <h2>Meet our local partners</h2>
-        <p>Two restaurants, one shared goal: making good use of surplus food.</p>
-    </div>
-
-    <div class="restaurant-grid">
-
-        <!-- BYANJAN -->
-        <article class="restaurant-card byanjan-card">
-            <div class="restaurant-banner byanjan-banner">
-                <span class="restaurant-symbol">🍃</span>
-                <span class="partner-label">FIRST MEALSHARE PARTNER</span>
-            </div>
-
-            <div class="restaurant-content">
-                <p class="restaurant-category">GREEN PARTNER</p>
-                <h3>BYANJAN RESTAURANT &amp; CAFE</h3>
-                <p>
-                    BYANJAN RESTAURANT &amp; CAFE is MealShare Aldershot's
-                    first restaurant partner. By taking part in this
-                    project, the restaurant helps give suitable surplus
-                    food a second chance and supports our aim of reducing
-                    food waste in the local community.
-                </p>
-
-                <div class="restaurant-actions">
-                    <a href="#request"
-                       class="request-button byanjan-request"
-                       onclick="document.getElementById('requestRestaurant').value='byanjan'">
-                        Request Food
-                    </a>
-                </div>
-            </div>
-        </article>
-
-        <!-- NANGLO -->
-        <article class="restaurant-card nanglo-card">
-            <div class="restaurant-banner nanglo-banner">
-                <span class="restaurant-symbol">🍊</span>
-                <span class="partner-label">MEALSHARE PARTNER</span>
-            </div>
-
-            <div class="restaurant-content">
-                <p class="restaurant-category">COMMUNITY PARTNER</p>
-                <h3>NANGLO CAFE &amp; RESTAURANT</h3>
-                <p>
-                    NANGLO CAFE &amp; RESTAURANT is another restaurant
-                    partner supporting the MealShare initiative.
-                    Through food donations, it helps make suitable
-                    surplus meals available for requests and contributes
-                    to a more sustainable local community.
-                </p>
-
-                <div class="restaurant-actions">
-                    <a href="#request"
-                       class="request-button nanglo-request"
-                       onclick="document.getElementById('requestRestaurant').value='nanglo'">
-                        Request Food
-                    </a>
-                </div>
-            </div>
-        </article>
-
-    </div>
-</section>
-
-<section class="section donation-section" id="donations">
-    <div class="section-heading">
-        <p class="eyebrow">FOOD TRACKER</p>
-        <h2>Available food donations</h2>
-        <p>Explore food currently listed by our restaurant partners.</p>
-    </div>
-
-    <div id="publicDonations" class="donation-grid">
-        <p class="empty-message">Loading available donations...</p>
-    </div>
-</section>
-
-<section class="section request-section" id="request">
-    <div class="request-container">
-        <div class="request-intro">
-            <p class="eyebrow">GET INVOLVED</p>
-            <h2>Request a food donation</h2>
             <p>
-                Select a restaurant and tell them what you would like
-                to request. Your request will appear in that restaurant's
-                dashboard in this demonstration.
+                MealShare connects local restaurants with people who need
+                food support. Our aim is to reduce food waste and make
+                surplus meals available to the community.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#available-food" class="primary-button">
+                    View Available Food
+                </a>
+
+                <a href="#mission" class="secondary-button">
+                    Learn About Us
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Food sharing illustration">
+            🍲
+        </div>
+    </section>
+
+    <section class="section" id="mission">
+        <div class="section-heading">
+            <p class="eyebrow">OUR PURPOSE</p>
+            <h2>Food should not go to waste</h2>
+            <p>
+                MealShare Aldershot is a student project designed to
+                connect surplus food with people who may need it.
             </p>
         </div>
 
-        <form id="publicRequestForm" class="main-form">
+        <div class="feature-grid">
+            <article class="feature-card">
+                <div class="feature-icon">🥗</div>
+                <h3>Reduce Food Waste</h3>
+                <p>
+                    Help restaurants share suitable surplus food instead
+                    of throwing it away at the end of the day.
+                </p>
+            </article>
 
-            <label for="requestRestaurant">Choose a restaurant</label>
-            <select id="requestRestaurant" required>
-                <option value="">Select a restaurant</option>
-                <option value="byanjan">BYANJAN RESTAURANT &amp; CAFE</option>
-                <option value="nanglo">NANGLO CAFE &amp; RESTAURANT</option>
-            </select>
+            <article class="feature-card">
+                <div class="feature-icon">🤝</div>
+                <h3>Support the Community</h3>
+                <p>
+                    Make available food easier for people to discover
+                    and request.
+                </p>
+            </article>
 
-            <label for="requestName">Your name</label>
-            <input id="requestName" type="text"
-                   placeholder="Enter your name" required>
+            <article class="feature-card">
+                <div class="feature-icon">📦</div>
+                <h3>Track Donations</h3>
+                <p>
+                    Keep a simple record of food donations, requests
+                    and distribution.
+                </p>
+            </article>
+        </div>
+    </section>
 
-            <label for="requestContact">Contact details</label>
-            <input id="requestContact" type="text"
-                   placeholder="Email or phone number" required>
+    <section class="section" id="restaurants">
+        <div class="section-heading">
+            <p class="eyebrow">OUR RESTAURANTS</p>
+            <h2>Meet our restaurant partners</h2>
+            <p>
+                Local restaurants can list suitable surplus food
+                for people in the community.
+            </p>
+        </div>
 
-            <label for="requestQuantity">Number of portions requested</label>
-            <input id="requestQuantity" type="number" min="1" max="100"
-                   placeholder="e.g. 2" required>
+        <div class="restaurant-grid">
 
-            <label for="requestMessage">Additional information</label>
-            <textarea id="requestMessage" rows="3"
-                      placeholder="Optional message"></textarea>
+            <article class="restaurant-card byanjan-card">
+                <div class="restaurant-banner byanjan-banner">
+                    <p class="eyebrow">FIRST RESTAURANT PARTNER</p>
+                    <h2>BYANJAN RESTAURANT &amp; CAFE</h2>
+                </div>
 
-            <button type="submit" class="primary-button">
-                Submit Food Request
-            </button>
+                <div class="restaurant-card-content">
+                    <h3 class="byanjan-text">BYANJAN</h3>
 
-            <p id="requestFeedback" class="feedback" aria-live="polite"></p>
-        </form>
-    </div>
-</section>
+                    <p>
+                        BYANJAN RESTAURANT &amp; CAFE is MealShare's
+                        first restaurant partner. Through this project,
+                        suitable surplus food remaining at the end of
+                        the day can be listed for community collection.
+                    </p>
+
+                    <div class="restaurant-actions">
+                        <button
+                            type="button"
+                            class="primary-button byanjan-request"
+                            data-request-restaurant="byanjan">
+                            Request Food
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="restaurant-card nanglo-card">
+                <div class="restaurant-banner nanglo-banner">
+                    <p class="eyebrow">RESTAURANT PARTNER</p>
+                    <h2>NANGLO CAFE &amp; RESTAURANT</h2>
+                </div>
+
+                <div class="restaurant-card-content">
+                    <h3 class="nanglo-text">NANGLO</h3>
+
+                    <p>
+                        NANGLO CAFE &amp; RESTAURANT is included as
+                        a restaurant partner in this MealShare demo.
+                        It can list suitable surplus meals and manage
+                        food requests through its restaurant dashboard.
+                    </p>
+
+                    <div class="restaurant-actions">
+                        <button
+                            type="button"
+                            class="primary-button nanglo-request"
+                            data-request-restaurant="nanglo">
+                            Request Food
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="section" id="available-food">
+        <div class="section-heading">
+            <p class="eyebrow">FOOD AVAILABLE</p>
+            <h2>Available food donations</h2>
+            <p>
+                Browse the food donations currently listed by our
+                restaurant partners.
+            </p>
+        </div>
+
+        <div id="publicDonations" class="donation-gallery">
+            <p class="empty-message">
+                No food donations are currently available.
+                Please check again later.
+            </p>
+        </div>
+    </section>
+
+    <section class="section form-section" id="request-food">
+        <div class="section-heading">
+            <p class="eyebrow">REQUEST FOOD</p>
+            <h2>Submit a food request</h2>
+            <p>
+                Complete the form below to request food from one
+                of our restaurant partners.
+            </p>
+        </div>
+
+        <div style="max-width: 600px; margin: 0 auto;">
+            <form id="publicRequestForm" class="main-form">
+
+                <label for="requestRestaurant">Choose restaurant</label>
+                <select id="requestRestaurant" required>
+                    <option value="">Select a restaurant</option>
+                    <option value="byanjan">BYANJAN RESTAURANT &amp; CAFE</option>
+                    <option value="nanglo">NANGLO CAFE &amp; RESTAURANT</option>
+                </select>
+
+                <label for="requestName">Your name</label>
+                <input
+                    id="requestName"
+                    type="text"
+                    placeholder="Enter your name"
+                    required>
+
+                <label for="requestContact">Contact information</label>
+                <input
+                    id="requestContact"
+                    type="text"
+                    placeholder="Enter a contact method"
+                    required>
+
+                <label for="requestQuantity">Number of portions</label>
+                <input
+                    id="requestQuantity"
+                    type="number"
+                    min="1"
+                    max="100"
+                    placeholder="e.g. 2"
+                    required>
+
+                <label for="requestMessage">Additional message</label>
+                <textarea
+                    id="requestMessage"
+                    rows="4"
+                    placeholder="Add any relevant information"></textarea>
+
+                <button type="submit" class="primary-button">
+                    Submit Request
+                </button>
+
+                <p id="requestFeedback" class="feedback" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+</main>
 
 <footer class="site-footer">
-    <a href="index.html" class="logo">Meal<span>Share</span></a>
-    <p>Sharing Food, Sharing Hope | MealShare Aldershot</p>
-    <p class="footer-note">Student project demonstration website.</p>
+    <p>MealShare Aldershot | Sharing Food, Sharing Hope</p>
+    <p>Student demonstration project</p>
 </footer>
 
+<script>
+    // Select the restaurant automatically when a Request Food button is clicked.
+    document.querySelectorAll("[data-request-restaurant]").forEach(button => {
+        button.addEventListener("click", function () {
+            const restaurant = this.dataset.requestRestaurant;
+            const restaurantSelect = document.getElementById("requestRestaurant");
+
+            restaurantSelect.value = restaurant;
+
+            document.getElementById("request-food").scrollIntoView({
+                behavior: "smooth"
+            });
+        });
+    });
+</script>
+
 <script src="js/app.js"></script>
+
 </body>
 </html>

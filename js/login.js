@@ -1,3 +1,6 @@
+// =========================================
+// MEALSHARE RESTAURANT LOGIN
+// =========================================
 
 const restaurantPasswords = {
     byanjan: "byanjan123",
@@ -19,7 +22,7 @@ const loginBody = document.body;
 const loginTitle = document.getElementById("loginTitle");
 const loginEyebrow = document.getElementById("loginEyebrow");
 
-// Read restaurant selection from URL if provided.
+// Read restaurant selection from the URL.
 const parameters = new URLSearchParams(window.location.search);
 const requestedRestaurant = parameters.get("restaurant");
 
@@ -27,7 +30,7 @@ if (requestedRestaurant && restaurantPasswords[requestedRestaurant]) {
     restaurantSelect.value = requestedRestaurant;
 }
 
-// Change login theme when a restaurant is selected.
+// Change login appearance according to restaurant.
 function updateLoginTheme() {
     const restaurant = restaurantSelect.value;
 
@@ -39,14 +42,19 @@ function updateLoginTheme() {
 
     if (restaurant === "byanjan") {
         loginBody.classList.add("login-byanjan");
+
         loginTitle.textContent = "BYANJAN Login";
         loginEyebrow.textContent = "BYANJAN RESTAURANT & CAFE";
+
     } else if (restaurant === "nanglo") {
         loginBody.classList.add("login-nanglo");
+
         loginTitle.textContent = "NANGLO Login";
         loginEyebrow.textContent = "NANGLO CAFE & RESTAURANT";
+
     } else {
         loginBody.classList.add("login-default");
+
         loginTitle.textContent = "Restaurant Login";
         loginEyebrow.textContent = "PARTNER ACCESS";
     }
@@ -55,6 +63,7 @@ function updateLoginTheme() {
     feedback.className = "feedback";
 }
 
+// Listen for restaurant selection.
 restaurantSelect.addEventListener("change", updateLoginTheme);
 
 // Show or hide password.
@@ -62,7 +71,6 @@ togglePassword.addEventListener("click", function () {
     const showing = passwordInput.type === "text";
 
     passwordInput.type = showing ? "password" : "text";
-
     togglePassword.textContent = showing ? "Show" : "Hide";
 
     togglePassword.setAttribute(
@@ -76,7 +84,7 @@ togglePassword.addEventListener("click", function () {
     );
 });
 
-// Login validation.
+// Check login details.
 loginForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
@@ -95,11 +103,10 @@ loginForm.addEventListener("submit", function (event) {
         return;
     }
 
-    // Demonstration login only.
     sessionStorage.setItem("mealshareLoggedIn", restaurant);
 
     window.location.href = dashboardPages[restaurant];
 });
 
-// Apply the correct theme on initial page load.
+// Set the correct theme when the page first loads.
 updateLoginTheme();
